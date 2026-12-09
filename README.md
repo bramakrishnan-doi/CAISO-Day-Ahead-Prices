@@ -1,4 +1,4 @@
-# MEAD Price Tracker (GitHub Pages starter)
+# MEAD Price Tracker
 
 Static analysis site for CAISO day-ahead prices at node `MEADS_2_N101`.
 
